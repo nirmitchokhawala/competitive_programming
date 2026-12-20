@@ -8,18 +8,14 @@ const ll mod = 1e9 + 7;
 const ll inf = 1e18;
 
 void solve() {
-ll n;cin >> n;
-if(n < 4){
-    cout << -1 << "\n";
-}
-else{
-    cout << 4 << ' ';
-    for(ll i = n ; i > 0 ; --i){
-        if(i == 4)continue;
-        else cout << i << ' ';
+    int n;
+    cin >> n;
+    if (n < 4) cout << "-1\n";
+    else {
+        cout << "4 3 2 1";
+        for (int i = 5; i <= n; i++) cout << ' ' << i;
+        cout << '\n';
     }
-    cout << "\n";
-}
 }
 
 int main() {
